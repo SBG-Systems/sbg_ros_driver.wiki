@@ -1,5 +1,5 @@
 Update the repo to ROS server
 
-▶ catkin_prepare_release --bump {major, minor, patch}
+```catkin_prepare_release --bump {major, minor, patch}```
 
-▶ bloom-release --rosdistro kinetic --track kinetic sbg_driver
+```bloom-release --rosdistro kinetic --track kinetic sbg_driver```
