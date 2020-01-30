@@ -1,20 +1,16 @@
-Update the repo to ROS server
+### ROS Wiki page
+http://wiki.ros.org/sbg_driver
 
-```catkin_prepare_release --bump {major, minor, patch}```
+In order to be able to modify the wikipage, add the user to this page
+https://github.com/ros-infrastructure/roswiki/issues/258
 
-```bloom-release --rosdistro kinetic --track kinetic sbg_driver```
+### Release
+https://github.com/SBG-Systems/sbg_ros_driver/blob/devel/releasePackage.md
 
-For new track : 
-
-```bloom-release --rosdistro <ros_distro> --track <ros_distro> <your_repository_name> --edit```
-
-(see here : [Releasing a Package for the First Time](http://wiki.ros.org/bloom/Tutorials/FirstTimeRelease#Configure_a_Release_Track))
-
-Prerelease test command example
-
-`generate_prerelease_script.py \`
-  `https://raw.githubusercontent.com/ros-infrastructure/ros_buildfarm_config/production/index.yaml \`
-  `melodic default ubuntu bionic amd64 \`
-  `sbg_driver \`
-  `--level 0 \`
-  `--output-dir ./`
+### Usefull links
+* http://wiki.ros.org/
+* http://wiki.ros.org/ROS/ReleasingAPackage
+* http://wiki.ros.org/bloom
+* https://github.com/ros/rosdistro
+* http://build.ros.org/
+* http://wiki.ros.org/bloom/Tutorials/ReleaseCatkinPackage
